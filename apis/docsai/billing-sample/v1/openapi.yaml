@@ -14,7 +14,7 @@ info:
     name: DocsAI documentation team
     url: https://github.com/rajnishkg/docsai-docs
 servers:
-  - url: http://127.0.0.1:4021
+  - url: http://127.0.0.1:7021
     description: Local mock
   - url: https://billing.example.invalid/v1
     description: Example host (does not resolve)
