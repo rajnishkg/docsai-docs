@@ -22,7 +22,7 @@ info:
     name: CC BY 4.0
     identifier: CC-BY-4.0
 servers:
-  - url: http://127.0.0.1:4175
+  - url: http://127.0.0.1:7000
     description: Local DocsAI console
 tags:
   - name: Session
