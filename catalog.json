@@ -1170,16 +1170,7 @@
         "apis/docsai/console-api/v1/content/errors.md"
       ],
       "section": "api-docs",
-      "order": 90,
-      "environments": [
-        {
-          "id": "mock",
-          "label": "Local mock",
-          "kind": "mock",
-          "baseUrl": "http://127.0.0.1:4020",
-          "enabled": true
-        }
-      ]
+      "order": 90
     },
     {
       "id": "billing-sample",
